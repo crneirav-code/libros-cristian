@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,51 +43,143 @@
 
   <!-- Datos estructurados: Autor + Sitio -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://cneirav.cl/#website",
-        "url": "https://cneirav.cl/",
-        "name": "Cristian Neira V.",
-        "inLanguage": "es",
-        "publisher": { "@id": "https://cneirav.cl/#person" }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://cneirav.cl/#person",
-        "name": "Cristian Neira V.",
-        "url": "https://cneirav.cl/",
-        "image": "https://cneirav.cl/cneira1.jpg",
-        "jobTitle": "Autor y estratega",
-        "nationality": "Chilena",
-        "description": "Estratega, investigador y autor chileno. Su obra combina filosofía, psicología, sociología y tecnología para explorar el poder, el liderazgo y la transformación digital.",
-        "sameAs": [
-          "https://www.linkedin.com/in/cristian-neirav/",
-          "https://www.instagram.com/cneira_valenzuela/",
-          "https://www.amazon.com/stores/author/B0CVNMLSNZ"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cneirav.cl/#website",
+      "url": "https://cneirav.cl/",
+      "name": "Cristian Neira V.",
+      "inLanguage": "es-CL",
+      "publisher": {
+        "@id": "https://cneirav.cl/#person"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Person",
+      "@id": "https://cneirav.cl/#person",
+      "name": "Cristian Neira V.",
+      "url": "https://cneirav.cl/",
+      "image": "https://cneirav.cl/cneira1.jpg",
+      "jobTitle": "Autor y estratega",
+      "nationality": {
+        "@type": "Country",
+        "name": "Chile"
+      },
+      "description": "Estratega, investigador y autor chileno. Su obra combina filosofía, psicología, sociología y tecnología para explorar el poder, el liderazgo y la transformación digital.",
+      "sameAs": [
+        "https://www.linkedin.com/in/cristian-neirav/",
+        "https://www.instagram.com/cneira_valenzuela/",
+        "https://www.amazon.com/stores/author/B0CVNMLSNZ"
+      ],
+      "alternateName": "Cristian Neira Valenzuela",
+      "knowsAbout": [
+        "Estrategia organizacional",
+        "Liderazgo",
+        "Poder informal",
+        "Inteligencia artificial"
+      ]
+    }
+  ]
+}
+</script>
 
   <!-- Datos estructurados: Libros -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "item": { "@type": "Book", "name": "El Último Prompt", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/el_ultimo_prompt.jpg", "url": "https://cneirav.cl/blog/el-ultimo-prompt.html" } },
-      { "@type": "ListItem", "position": 2, "item": { "@type": "Book", "name": "El Tablero Invisible", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/tablero-invisible1.jpg", "url": "https://a.co/d/0bmv8Maw" } },
-      { "@type": "ListItem", "position": 3, "item": { "@type": "Book", "name": "Manual de Succión Ejecutiva", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/manual-de-succion-ejecutiva.jpg", "url": "https://www.amazon.com/dp/B0FTTBJKBG" } },
-      { "@type": "ListItem", "position": 4, "item": { "@type": "Book", "name": "Cosecha de Emociones: La Energía Secreta", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/cosecha-de-emociones.jpg", "url": "https://www.amazon.com/dp/B0CVNJLV1F" } },
-      { "@type": "ListItem", "position": 5, "item": { "@type": "Book", "name": "El Último Líder Humano", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/ultimo-lider-humano.jpg", "url": "https://a.co/d/7PMAvcy" } },
-      { "@type": "ListItem", "position": 6, "item": { "@type": "Book", "name": "Narrativas Cuánticas: Reescribiendo tu Realidad", "author": { "@id": "https://cneirav.cl/#person" }, "inLanguage": "es", "image": "https://cneirav.cl/covers/narrativas-cuanticas.jpg", "url": "https://www.amazon.com/dp/B0D9DNNSFK" } }
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Book",
+        "name": "El Último Prompt",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es",
+        "image": "https://cneirav.cl/covers/el_ultimo_prompt.jpg",
+        "url": "https://cneirav.cl/blog/el-ultimo-prompt.html"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Book",
+        "name": "El Tablero Invisible",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es-CL",
+        "image": "https://cneirav.cl/covers/tablero-invisible1.jpg",
+        "url": "https://cneirav.cl/blog/el-tablero-invisible.html",
+        "@id": "https://cneirav.cl/blog/el-tablero-invisible.html#libro",
+        "description": "El tablero invisible, de Cristian Neira V., examina cómo operan el poder informal, la influencia y las reglas no escritas en las organizaciones."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Book",
+        "name": "Manual de Succión Ejecutiva",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es",
+        "image": "https://cneirav.cl/covers/manual-de-succion-ejecutiva.jpg",
+        "url": "https://www.amazon.com/dp/B0FTTBJKBG"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Book",
+        "name": "Cosecha de Emociones: La Energía Secreta",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es",
+        "image": "https://cneirav.cl/covers/cosecha-de-emociones.jpg",
+        "url": "https://www.amazon.com/dp/B0CVNJLV1F"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Book",
+        "name": "El Último Líder Humano",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es",
+        "image": "https://cneirav.cl/covers/ultimo-lider-humano.jpg",
+        "url": "https://a.co/d/7PMAvcy"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Book",
+        "name": "Narrativas Cuánticas: Reescribiendo tu Realidad",
+        "author": {
+          "@id": "https://cneirav.cl/#person"
+        },
+        "inLanguage": "es",
+        "image": "https://cneirav.cl/covers/narrativas-cuanticas.jpg",
+        "url": "https://www.amazon.com/dp/B0D9DNNSFK"
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     /* ====- MODAL DETALLE LIBRO (móvil, botones centrados) ==== */
@@ -559,11 +651,12 @@
     </div>
 
     <!-- El Tablero Invisible -->
-    <div class="book-card">
+    <div class="book-card" id="el-tablero-invisible">
       <a class="book-cover" href="https://a.co/d/0bmv8Maw" target="_blank" rel="noopener">
         <img src="covers/tablero-invisible1.jpg" alt="El Tablero Invisible">
       </a>
       <div class="book-title">El Tablero Invisible</div>
+      <p><a href="/blog/el-tablero-invisible.html">Leer los diez ensayos de la serie</a></p>
       <div class="book-actions">
         <button
           class="btn js-detail"

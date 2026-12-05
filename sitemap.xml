@@ -4,9 +4,7 @@
 
   <url>
     <loc>https://cneirav.cl/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://cneirav.cl/cneira1.jpg</image:loc>
       <image:title>Cristian Neira V.</image:title>
@@ -15,16 +13,12 @@
 
   <url>
     <loc>https://cneirav.cl/blog.html</loc>
-    <lastmod>2026-07-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-05</lastmod>
   </url>
 
   <url>
     <loc>https://cneirav.cl/blog/el-ultimo-prompt.html</loc>
     <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
     <image:image>
       <image:loc>https://cneirav.cl/covers/el_ultimo_prompt.jpg</image:loc>
       <image:title>El Último Prompt</image:title>
@@ -34,8 +28,6 @@
   <url>
     <loc>https://cneirav.cl/blog/manual-de-succion-ejecutiva.html</loc>
     <lastmod>2026-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
     <image:image>
       <image:loc>https://cneirav.cl/covers/manual-de-succion-ejecutiva.jpg</image:loc>
       <image:title>Manual de Succión Ejecutiva</image:title>
@@ -45,8 +37,6 @@
   <url>
     <loc>https://cneirav.cl/blog/cosecha-de-emociones-la-energia-secreta.html</loc>
     <lastmod>2026-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
     <image:image>
       <image:loc>https://cneirav.cl/covers/cosecha-de-emociones.jpg</image:loc>
       <image:title>Cosecha de Emociones: La Energía Secreta</image:title>
@@ -56,8 +46,6 @@
   <url>
     <loc>https://cneirav.cl/blog/el-ultimo-lider-humano.html</loc>
     <lastmod>2026-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
     <image:image>
       <image:loc>https://cneirav.cl/covers/ultimo-lider-humano.jpg</image:loc>
       <image:title>El Último Líder Humano</image:title>
@@ -67,8 +55,6 @@
   <url>
     <loc>https://cneirav.cl/blog/narrativas-cuanticas-reescribiendo-tu-realidad.html</loc>
     <lastmod>2026-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
     <image:image>
       <image:loc>https://cneirav.cl/covers/narrativas-cuanticas.jpg</image:loc>
       <image:title>Narrativas Cuánticas: Reescribiendo tu Realidad</image:title>
@@ -77,14 +63,23 @@
 
   <url>
     <loc>https://cneirav.cl/blog/el-poder-que-no-aparece-en-el-organigrama.html</loc>
-    <lastmod>2026-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://cneirav.cl/covers/tablero-invisible1.jpg</image:loc>
       <image:title>El Tablero Invisible</image:title>
     </image:image>
   </url>
 
-  <url><loc>https://cneirav.cl/libros.html</loc><lastmod>2026-11-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cneirav.cl/libros.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://cneirav.cl/blog/el-tablero-invisible.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-quien-define-la-metrica.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-la-agenda-tambien-manda.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-no-todas-las-voces-validan-igual.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-la-ia-hereda-el-tablero.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-a-veces-salir-es-la-jugada.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-el-acuerdo-que-desarma-al-equipo.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-la-competencia-empieza-antes.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-como-llegaste-tambien-cuenta.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-una-sospecha-no-es-un-diagnostico.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://cneirav.cl/blog/tablero-invisible-despues-de-automatizar.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

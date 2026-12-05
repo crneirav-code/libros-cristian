@@ -1,0 +1,31 @@
+html{scroll-padding-top:1.4rem}
+body{font-size:1rem;background:var(--paper)}
+a{color:#773522;text-decoration:underline;text-underline-offset:.18em}
+a:hover{color:#482016}
+.ed-shell{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+.ed-head{border-bottom:1px solid var(--line);background:#f8f5ed}
+.ed-head .ed-shell{min-height:4.75rem;display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.5rem;flex-wrap:wrap;padding-block:.5rem}
+.ed-head .mark{font:700 1.2rem var(--serif);color:var(--ink);text-decoration:none}
+.ed-head nav{display:flex;gap:1.1rem}
+.ed-head nav a,.ed-back{display:inline-flex;align-items:center;min-height:44px}
+.ed-main{padding-block:clamp(2rem,6vw,5.5rem)}
+.ed-main h1{font:400 clamp(2.5rem,6vw,5rem)/1.04 var(--serif);letter-spacing:-.045em;max-width:19ch}
+.ed-label{text-transform:uppercase;font-size:.84rem;letter-spacing:.13em;font-weight:700;color:#773522;margin:.8rem 0}
+.ed-meta{color:var(--muted);margin-block:1rem}
+.ed-lead{margin:1.35rem 0 1.5rem;font:1.3rem/1.55 var(--serif);max-width:43rem}
+.ed-hero-grid{display:grid;grid-template-columns:1fr minmax(10rem,17rem);gap:clamp(1.5rem,6vw,5rem);align-items:start}
+.ed-cover{width:100%;height:auto;box-shadow:0 12px 25px #24190e23;border-radius:.35rem}
+.ed-prose{max-width:46rem}
+.ed-prose section{margin-top:2.4rem}
+.ed-prose h2,.ed-index h2{font:400 clamp(1.55rem,3vw,2.2rem)/1.18 var(--serif);letter-spacing:-.028em}
+.ed-prose p:not(.ed-label){margin-top:.75rem;line-height:1.72}
+.ed-note{border-inline-start:3px solid #a44b30;background:#f7eadd;padding:1rem 1.15rem;margin-block:2rem}
+.ed-note p{margin:.3rem 0 0}
+.ed-index{margin-top:2.6rem;max-width:53rem}
+.ed-index ol{padding-inline-start:1.8rem}
+.ed-index li{padding:1rem .1rem;border-bottom:1px solid var(--line)}
+.ed-index li p{margin-top:.3rem;color:var(--muted)}
+.ed-pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1rem;border-block:1px solid var(--line);max-width:46rem}
+.ed-foot{background:#282923;color:#f8f4e7;padding-block:1.5rem}
+.ed-foot a{color:inherit}
+@media(max-width:600px){.ed-hero-grid{grid-template-columns:minmax(0,1fr)}.ed-cover{width:min(48%,10rem)}.ed-main h1{max-width:none}.ed-head nav{gap:.8rem}}
